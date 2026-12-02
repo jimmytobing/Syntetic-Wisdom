@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#1675C1</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>Ruang kerja Wisdom Discovery Engine untuk ingest khotbah, transkrip, QA audio, insight, audiens, dan perencanaan konten.</description>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <label>WDE - Wisdom Discovery Engine</label>
+    <navType>Standard</navType>
+    <tabs>standard-Home</tabs>
+    <tabs>Sermon_Source__c</tabs>
+    <tabs>Transcript_Job__c</tabs>
+    <tabs>WDE_Batch_Run__c</tabs>
+    <tabs>Sermon_Segment__c</tabs>
+    <tabs>WDE_Audio_QA_Claim__c</tabs>
+    <tabs>WDE_QA_Release__c</tabs>
+    <tabs>Wisdom_Concept__c</tabs>
+    <tabs>Wisdom_Concept_Evidence__c</tabs>
+    <tabs>Wisdom_Relation__c</tabs>
+    <tabs>Wisdom_Insight__c</tabs>
+    <tabs>Wisdom_Insight_Concept__c</tabs>
+    <tabs>WDE_Audience_Need__c</tabs>
+    <tabs>WDE_Audience_Signal__c</tabs>
+    <tabs>WDE_Audience_Trend__c</tabs>
+    <tabs>WDE_Content_Plan__c</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>
