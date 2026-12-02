@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>WDE_Workspace</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>Transcript_Job__c</members>
+        <members>WDE_Audience_Need__c</members>
+        <members>WDE_Audience_Signal__c</members>
+        <members>WDE_Audience_Trend__c</members>
+        <members>WDE_Audio_QA_Claim__c</members>
+        <members>WDE_Batch_Run__c</members>
+        <members>WDE_Content_Plan__c</members>
+        <members>WDE_QA_Release__c</members>
+        <members>Wisdom_Concept__c</members>
+        <members>Wisdom_Insight_Concept__c</members>
+        <members>Wisdom_Insight__c</members>
+        <members>Wisdom_Relation__c</members>
+        <name>CustomTab</name>
+    </types>
+    <version>68.0</version>
+</Package>
